@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f8f2" />
+    <meta
+      name="description"
+      content="Tenangkan.my.id Store — etalase demo untuk contoh produk perawatan diri dan relaksasi."
+    />
+    <title>Tenangkan.my.id Store — Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-mark" viewBox="0 0 48 48">
+        <path d="M24 4.5a19.5 19.5 0 1 0 0 39 19.5 19.5 0 0 0 0-39Z" fill="currentColor" />
+        <path d="M24 14v20M14 24h20" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+        <circle cx="35.5" cy="12.5" r="4.5" fill="#f5bd78" />
+      </symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24">
+        <path d="M4.5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-sparkle" viewBox="0 0 24 24">
+        <path d="M12 2.8 14.1 9l6.1 2.1-6.1 2.1-2.1 6.1-2.1-6.1-6.1-2.1L9.9 9 12 2.8Zm7.2 13.1.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6Z" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-leaf" viewBox="0 0 24 24">
+        <path d="M19.5 4.5c-7.7.1-12.7 2.6-13.9 7.2-.8 3.1 1.1 5.7 4.1 5.7 4.7 0 7.8-5.3 9.8-12.9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M4.5 20c2.1-4.4 5.2-7.5 10.2-10.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-vitamin" viewBox="0 0 64 64">
+        <path d="M18 28h28l-3 23H21l-3-23Z" fill="#f5eee0" />
+        <path d="M46 32h4a7 7 0 0 1 0 14h-6" fill="none" stroke="#d9c6a7" stroke-width="4" stroke-linecap="round" />
+        <path d="M24 21c-3-4 3-5 0-9m10 9c-3-4 3-5 0-9" fill="none" stroke="#a4b79a" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M31 36c5-7 12-7 13-6-1 7-5 12-13 11-4 0-7-2-8-5 3-2 5-2 8 0Z" fill="#91a985" />
+        <path d="M29 41c4-4 8-7 13-9" fill="none" stroke="#f5eee0" stroke-width="1.5" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-bandage" viewBox="0 0 64 64">
+        <path d="M8 21c12-8 36-8 48 0v21c-12 8-36 8-48 0V21Z" fill="#edc8ad" />
+        <path d="M12 25c11-6 29-6 40 0v13c-11 6-29 6-40 0V25Z" fill="#f7e9dc" />
+        <path d="M18 31c3 4 6 4 9 0m10 0c3 4 6 4 9 0" fill="none" stroke="#bc8e73" stroke-width="2.5" stroke-linecap="round" />
+        <path d="m8 24-5-5m53 5 5-5" stroke="#bc8e73" stroke-width="2.5" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-sanitizer" viewBox="0 0 64 64">
+        <path d="M27 9h12v7H27zM29 16h8v8h-8z" fill="#728b72" />
+        <path d="M23 23h20a5 5 0 0 1 5 5v26a5 5 0 0 1-5 5H23a5 5 0 0 1-5-5V28a5 5 0 0 1 5-5Z" fill="#d9e7d7" />
+        <rect x="23" y="34" width="20" height="14" rx="4" fill="#f7f5eb" />
+        <path d="M32 44c-6-4-5-8 0-13 5 5 6 9 0 13Z" fill="#9cae83" />
+        <path d="M32 42c2-3 4-5 6-6" stroke="#f7f5eb" stroke-width="1.4" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-mask" viewBox="0 0 64 64">
+        <circle cx="32" cy="33" r="22" fill="#cddcdd" />
+        <path d="M13 28c7-9 13 3 19-1s13-9 19 0M12 37c8-7 14 4 21 0s12-6 19 1" fill="none" stroke="#9db6b6" stroke-width="2.5" stroke-linecap="round" />
+        <path d="M28 16c2-2 6-2 8 0" fill="none" stroke="#eef3f1" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-thermometer" viewBox="0 0 64 64">
+        <path d="M11 19c8-4 15-4 21 0v34c-6-4-13-4-21 0V19Zm42 0c-8-4-15-4-21 0v34c6-4 13-4 21 0V19Z" fill="#e1dced" />
+        <path d="M17 26c4-1 7-1 10 1m-10 6c4-1 7-1 10 1m10-7c3-2 6-2 10-1m-10 7c3-2 6-2 10-1" fill="none" stroke="#a69ab7" stroke-width="2" stroke-linecap="round" />
+        <path d="M32 19v34" stroke="#c1b7cf" stroke-width="2" />
+      </symbol>
+      <symbol id="icon-wipe" viewBox="0 0 64 64">
+        <path d="M22 34h20l-3 22H25l-3-22Z" fill="#d8e5d2" />
+        <path d="M20 31h24v6H20z" fill="#a8bc9e" />
+        <path d="M27 29 17 12m17 17L29 9m10 20 8-17" fill="none" stroke="#718b72" stroke-width="2.3" stroke-linecap="round" />
+        <path d="M30 26c-3-5 3-6 0-11m8 11c-3-5 3-6 0-11" fill="none" stroke="#b5c4a7" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m5 12.5 4.3 4.3L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+    </svg>
+
+    <div class="demo-strip">
+      <span class="demo-strip__dot" aria-hidden="true"></span>
+      <span>Website demo — belum menerima pesanan atau pembayaran</span>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#beranda" aria-label="Tenangkan.my.id Store, ke beranda">
+          <svg class="brand__mark" aria-hidden="true"><use href="#icon-mark" /></svg>
+          <img class="brand__png-logo" src="logo.png" alt="" aria-hidden="true" data-brand-logo />
+          <span class="brand__name">Tenangkan<span>.my.id</span><small>STORE</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <a href="#produk">Produk</a>
+          <a href="#tentang">Tentang demo</a>
+          <a class="button button--small button--outline" href="https://instagram.com/USERNAME" target="_blank" rel="noopener noreferrer" data-instagram-link>
+            Chat lewat Instagram DM
+            <svg class="button__icon" aria-hidden="true"><use href="#icon-arrow" /></svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="beranda">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow"><svg aria-hidden="true"><use href="#icon-sparkle" /></svg> Ruang kecil untuk jeda</p>
+            <h1>Perhatian kecil,<br /><span>rasa lebih tenang.</span></h1>
+            <p class="hero__description">
+              Kenali contoh produk untuk menemani rutinitas perawatan diri dan suasana rileks. Semua produk di sini hanya dummy dan bukan obat penenang.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#produk">Lihat Produk <svg class="button__icon" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+              <span class="hero__note"><svg aria-hidden="true"><use href="#icon-check" /></svg> Produk relaksasi non-obat</span>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Ilustrasi perlengkapan perawatan sehari-hari" role="img">
+            <div class="hero-art__halo"></div>
+            <div class="hero-art__sparkle hero-art__sparkle--one">✳</div>
+            <div class="hero-art__sparkle hero-art__sparkle--two">✦</div>
+            <div class="hero-art__plant"><svg aria-hidden="true"><use href="#icon-leaf" /></svg></div>
+            <div class="hero-art__box">
+              <div class="hero-art__box-top"><span>JEDA SEJENAK</span><span class="hero-art__box-plus">+</span></div>
+              <div class="hero-art__box-illustration"><svg aria-hidden="true"><use href="#icon-vitamin" /></svg></div>
+              <strong>WAKTU UNTUK<br />DIRI SENDIRI</strong>
+              <small>Etalase demo</small>
+            </div>
+            <div class="hero-art__bubble hero-art__bubble--top"><span class="bubble-icon">✓</span><span>Pilihan harian<br /><small>yang praktis</small></span></div>
+            <div class="hero-art__bubble hero-art__bubble--bottom"><span class="bubble-leaf"><svg aria-hidden="true"><use href="#icon-leaf" /></svg></span><span>Jaga diri<br /><small>dengan bijak</small></span></div>
+            <div class="hero-art__ground"></div>
+          </div>
+        </div>
+        <div class="hero__curve" aria-hidden="true"></div>
+      </section>
+
+      <section class="products section" id="produk">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow eyebrow--muted">Katalog pilihan</p>
+              <h2>Temani waktu jedamu</h2>
+              <p class="section-heading__text">Contoh produk perawatan diri dan relaksasi, bukan obat atau pengganti saran tenaga kesehatan.</p>
+            </div>
+            <span class="dummy-label"><span></span> Semua data & harga adalah dummy</span>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-card__visual product-card__visual--yellow"><span class="product-card__tag">Minuman herbal</span><svg aria-hidden="true"><use href="#icon-vitamin" /></svg></div>
+              <div class="product-card__body"><p class="product-card__category">Dummy · non-obat</p><h3>Teh herbal chamomile</h3><div class="product-card__footer"><span class="price">Rp25.000</span><span class="price-note">harga contoh</span></div></div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__visual product-card__visual--peach"><span class="product-card__tag">Aksesori relaksasi</span><svg aria-hidden="true"><use href="#icon-bandage" /></svg></div>
+              <div class="product-card__body"><p class="product-card__category">Dummy · non-obat</p><h3>Penutup mata kain</h3><div class="product-card__footer"><span class="price">Rp18.000</span><span class="price-note">harga contoh</span></div></div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__visual product-card__visual--mint"><span class="product-card__tag">Aroma</span><svg aria-hidden="true"><use href="#icon-sanitizer" /></svg></div>
+              <div class="product-card__body"><p class="product-card__category">Dummy · non-obat</p><h3>Minyak aromaterapi lavender</h3><div class="product-card__footer"><span class="price">Rp32.000</span><span class="price-note">harga contoh</span></div></div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__visual product-card__visual--blue"><span class="product-card__tag">Aktivitas relaksasi</span><svg aria-hidden="true"><use href="#icon-mask" /></svg></div>
+              <div class="product-card__body"><p class="product-card__category">Dummy · non-obat</p><h3>Bola remas</h3><div class="product-card__footer"><span class="price">Rp16.000</span><span class="price-note">harga contoh</span></div></div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__visual product-card__visual--lavender"><span class="product-card__tag">Jurnal pribadi</span><svg aria-hidden="true"><use href="#icon-thermometer" /></svg></div>
+              <div class="product-card__body"><p class="product-card__category">Dummy · non-obat</p><h3>Buku jurnal diri</h3><div class="product-card__footer"><span class="price">Rp29.000</span><span class="price-note">harga contoh</span></div></div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__visual product-card__visual--sage"><span class="product-card__tag">Aroma ruangan</span><svg aria-hidden="true"><use href="#icon-wipe" /></svg></div>
+              <div class="product-card__body"><p class="product-card__category">Dummy · non-obat</p><h3>Diffuser aroma mini</h3><div class="product-card__footer"><span class="price">Rp45.000</span><span class="price-note">harga contoh</span></div></div>
+            </article>
+          </div>
+          <p class="catalog-note"><svg aria-hidden="true"><use href="#icon-sparkle" /></svg> Semua produk dan harga hanya contoh. Tidak ada obat penenang, klaim medis, atau transaksi sungguhan.</p>
+        </div>
+      </section>
+
+      <section class="demo-info section" id="tentang">
+        <div class="container demo-info__inner">
+          <div class="demo-info__icon"><svg aria-hidden="true"><use href="#icon-mark" /></svg></div>
+          <div class="demo-info__copy">
+            <p class="eyebrow eyebrow--light">Tentang website ini</p>
+            <h2>Ini masih berupa demo.</h2>
+            <p>Tenangkan.my.id Store belum menerima pesanan atau pembayaran. Katalog, harga, dan tampilan ini hanya contoh.</p>
+          </div>
+          <a class="button button--light" href="https://instagram.com/USERNAME" target="_blank" rel="noopener noreferrer" data-instagram-link>Chat lewat Instagram DM <svg class="button__icon" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+        </div>
+      </section>
+
+      <aside class="reminder section" aria-labelledby="reminder-title">
+        <div class="container reminder__inner">
+          <div class="reminder__badge"><svg aria-hidden="true"><use href="#icon-leaf" /></svg></div>
+          <div><p class="eyebrow eyebrow--muted">Pengingat</p><h2 id="reminder-title">Pilih dengan informasi yang tepat.</h2><p>Selalu baca label dan petunjuk pada kemasan. Bila perlu, konsultasikan dengan apoteker atau tenaga kesehatan.</p></div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a class="brand brand--footer" href="#beranda" aria-label="Tenangkan.my.id Store, ke beranda">
+          <svg class="brand__mark" aria-hidden="true"><use href="#icon-mark" /></svg>
+          <img class="brand__png-logo" src="logo.png" alt="" aria-hidden="true" data-brand-logo />
+          <span class="brand__name">Tenangkan<span>.my.id</span><small>STORE</small></span>
+        </a>
+        <p>Website demo untuk informasi contoh produk.</p>
+        <span class="copyright">© <span data-year>2026</span> Tenangkan.my.id Store</span>
+      </div>
+    </footer>
+  </body>
+</html>
